@@ -37,5 +37,20 @@ if (Meteor.isClient) {
 }
 ```
 
+Now, what if we wanted to update the 'x' value by add + 1 to it. We would need to retrieve the current value, increment it, and then set the new value.
+```javascript
+Session.set('x', Session.get('x') + 1);
+if (Meteor.isClient) {
+	//retrieve current value, increment, and share in variable
+	var newX = Session.get('x') + 1;
+
+	//now update 'x'
+	Session.set('x', newX);
+
+	//we could also do the two steps above in one step if we inline our code
+	Session.set('x', Session.get('x') + 1);
+}
+```
+
 ## Collections
 # Users
