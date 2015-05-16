@@ -1,5 +1,3 @@
-## Session
-
 While the syntax looks different, a session is just dictionary (a collection of 'keys' mapped to values). Keys can be any string. Values can be a _Number, Boolean, or String_.
 
 Only available inside of **if(Meteor.isClient)**
