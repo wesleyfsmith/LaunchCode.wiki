@@ -52,5 +52,31 @@ if (Meteor.isClient) {
 }
 ```
 
+Session value are reactive, so if you return a session inside of a template helper, it will re-run each time that session value changes.
+
+If this is our javascript:
+
+```javascript
+if (Meteor.isClient) {
+	
+	Template.hello.helpers({
+		count: function() {
+			return Session.get('x');
+		}
+	});
+
+}
+```
+
+And here's our html:
+
+```HTML
+<template name="hello">
+	<h1>
+		{{count}}
+	</h1>
+</template>
+```
+
 ## Collections
 # Users
