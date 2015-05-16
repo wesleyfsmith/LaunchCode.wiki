@@ -34,9 +34,11 @@ Now, when the "other" template is show, the "hello" template will be included in
 
 ### Helpers
 
+Helpers flow data from **code -> html**.
+
 So we've got some html, but it's static (our code doesn't change it). In meteor, when we want to update our html with code, we use {{handlebars}}.
 
-```javascript
+```html
 <template name="hello">
 	<h1>
 		{{count}}
@@ -63,3 +65,38 @@ Now, whenever {{count}} is placed inside the html of our _hello template_ it wil
 
 ### Events
 
+Events are the opposite of helpers. The go from **html -> code**. They are triggered when a users interacts with the html, usually a 'click'.
+
+Let's add a button to our html:
+
+```html
+<template name="hello">
+	<h1>
+		{{count}}
+	</h1>
+	<button>
+		click me
+	</button>
+</template>
+```
+
+Now, we want to listen to a specific event. The 'click button' event. Picking a specific event is called an _event selector_.
+
+Now, let's define the function that runs whenever the 'click button' event happens.
+
+```javascript
+if (Meteor.isClient) {
+	
+	Template.hello.events({
+
+		//'click button' is our event selector, it's specifies which event we want to listen to
+		'click button': function() {
+			//we are going increment the session value of x by 1
+			Session.set('x', Session.get('x') + 1);
+		}
+	});
+
+}
+```
+
+So when a user **clicks** on the **button** tag, we will update the **Session value of x**. Since Session is reactive, our **{{count}}** helper from above will re-run and show the new value of x in our html.
