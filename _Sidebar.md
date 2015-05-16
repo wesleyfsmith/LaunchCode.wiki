@@ -1,1 +1,5 @@
-sdfsdf
+- Javascript
+- HTML/CSS
+- Meteor JS
+ - Value
+- Startup Theory
