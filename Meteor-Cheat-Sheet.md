@@ -78,7 +78,7 @@ And here's our html:
 </template>
 ```
 
-**{{count}}** inside of the **<h1>** tag will update each time the 'x' on Session changes.
+**{{count}}** inside of the **h1** tag will update each time the 'x' on Session changes.
 
 ## Collections
 # Users
