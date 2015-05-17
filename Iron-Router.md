@@ -1,0 +1,1 @@
+[Read more about Iron Router at the official project page.](https://github.com/iron-meteor/iron-router)
