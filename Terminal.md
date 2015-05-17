@@ -11,4 +11,11 @@ Common commands include:
 - **pwd** 
   - prints the current terminal location
 
-When we are creating a meteor app, we will usually use one 
+When we are creating a meteor app, we will usually use one of the following commands:
+
+- **meteor create myapp**
+  - creates a meteor app in the folder myapp
+- **meteor**
+  - Runs your meteor app on localhost:3000 you must be inside of your current project folder to do this
+- **meteor add package:name**
+  - Adds the meteor package to your project. You must be inside of your current project folder to do this.
