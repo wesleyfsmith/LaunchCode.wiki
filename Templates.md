@@ -8,6 +8,18 @@ Templates are blocks of html code. Each template has a unique name.
 </template>
 ```
 
+### Handlebars
+
+Handlebars are used in any part of our template we we want to be dynamic. Whenever you see {{somevar}} that part of HTML can change dynamically.
+
+```html
+<template name="hello">
+	<h1>
+		{{count}}
+	</h1>
+</template>
+```
+
 ### Yield
 
 Yield is an easy way to include a template inside of another template. 
