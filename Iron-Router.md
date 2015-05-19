@@ -8,5 +8,8 @@ Iron Router creates routes that map to templates.  This is used to display diffe
 		this.route('home', {path: '/'});
 	});  //When the user loads myapp.com/home, serve them the home template
 
+When writing root templates, you can include other templates inside your templates.
+![YoDawg](https://imgflip.com/i/lorr9)
+
 
 [Read more about Iron Router at the official project page.](https://github.com/iron-meteor/iron-router)
