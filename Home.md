@@ -17,4 +17,4 @@ LaunchCode recommends:
 * Operating system: Mac OS X or [Ubuntu](http://www.ubuntu.com/)
 * Code editor: [WebStorm](https://www.jetbrains.com/webstorm/) - Message @wesleyfsmith or @macsj200 for a license key
 
-If you have to use Windows, we recommend you try to [dual-boot](https://help.ubuntu.com/community/WindowsDualBoot) or [emulate]() Ubuntu.  If these options don't work, you need to install [Cygwin](https://www.cygwin.com/).
+If you have to use Windows, we recommend you try to [dual-boot](https://help.ubuntu.com/community/WindowsDualBoot) or [emulate](https://github.com/wesleyfsmith/LaunchCode/wiki/Emulating-Ubuntu) Ubuntu.  If these options don't work, you need to install [Cygwin](https://www.cygwin.com/).
