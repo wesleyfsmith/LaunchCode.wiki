@@ -30,6 +30,6 @@ Cats.initEasySearch(['furColor', 'name']);
 </template>
 ```
 
-That's it!  Your application now supports Mongo text searching.  Here is an [example application]() using this method.
+That's it!  Your application now supports Mongo text searching.  Here is an [example application](https://github.com/macsj200/EasySearchDemo) using this method.
 
 See the easy search [docs](https://matteodem.github.io/meteor-easy-search/) for more information.
