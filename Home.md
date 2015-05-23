@@ -1,5 +1,3 @@
-# Core
-
 ## Getting started
 - We use [meteor](https://www.meteor.com/) to rapidly develop robust full stack JavaScript applications.  Install meteor to begin.
 - [Meteor cheat sheet](https://github.com/wesleyfsmith/LaunchCode/wiki/Meteor-Cheat-Sheet)
