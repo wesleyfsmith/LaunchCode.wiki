@@ -1,4 +1,4 @@
-# Welcome to the LaunchCode wiki!
+# Core
 
 ## Getting started
 - We use [meteor](https://www.meteor.com/) to rapidly develop robust full stack JavaScript applications.  Install meteor to begin.
