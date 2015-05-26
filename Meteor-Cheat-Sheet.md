@@ -19,3 +19,15 @@ Videos (In order)
 9. [Collection Relationships part 1](http://youtu.be/cQPjs0fZm7c)
 10. [Collection Relationships part 2](http://youtu.be/-sJZF7ffl3I)
 11. [Collection Relationships part 3](http://youtu.be/zrHatXyG2dc)
+
+New Videos with packages:
+
+1. [https://www.youtube.com/watch?v=NQPSbJNx6Do]
+2. [https://www.youtube.com/watch?v=3wriLQjc4bw]
+3. [https://www.youtube.com/watch?v=ii5bQaqSjaE]
+4. [https://www.youtube.com/watch?v=wuixGsnJwxc]
+5. [https://www.youtube.com/watch?v=PMCfebQWEmQ]
+6. [https://www.youtube.com/watch?v=AKs0Ad8uxyQ]
+7. [https://www.youtube.com/watch?v=JkIgCgwTqQY]
+
+Notes
