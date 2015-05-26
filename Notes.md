@@ -8,26 +8,27 @@
 
 A restaurant document looks like:
 
+```javascript
 {
 	name: String
 	avgCost: Number
 	style: String
 }
-
+```
 - Dishes Collection
-
+```javascript
 {
 	description: String
 	cost: Number
 }
-
+```
 - Reviews Collection
-
+```javascript
 {
 	text: String,
 	numOfStars: Number
 }
-
+```
 4. Install Schema pacakge
 
 https://github.com/aldeed/meteor-collection2
