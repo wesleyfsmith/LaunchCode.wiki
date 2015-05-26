@@ -22,7 +22,7 @@ Videos (In order)
 
 New Videos with packages:
 
-1. [https://www.youtube.com/watch?v=NQPSbJNx6Do]
+1. (https://www.youtube.com/watch?v=NQPSbJNx6Do)
 2. [https://www.youtube.com/watch?v=3wriLQjc4bw]
 3. [https://www.youtube.com/watch?v=ii5bQaqSjaE]
 4. [https://www.youtube.com/watch?v=wuixGsnJwxc]
@@ -30,4 +30,4 @@ New Videos with packages:
 6. [https://www.youtube.com/watch?v=AKs0Ad8uxyQ]
 7. [https://www.youtube.com/watch?v=JkIgCgwTqQY]
 
-Notes
+[Notes from Video](https://github.com/wesleyfsmith/LaunchCode/wiki/Notes)
