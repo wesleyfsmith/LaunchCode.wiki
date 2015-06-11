@@ -31,3 +31,10 @@ New Videos with packages:
 7. [https://www.youtube.com/watch?v=JkIgCgwTqQY]
 
 [Notes from Video](https://github.com/wesleyfsmith/LaunchCode/wiki/Notes)
+
+Boilerplate Videos
+
+1. (https://www.youtube.com/watch?v=n_QmUIOZPqg)
+2. (https://www.youtube.com/watch?v=CxKr2aInTqY)
+3. (https://www.youtube.com/watch?v=laU3hivBJZQ)
+4. (https://www.youtube.com/watch?v=RJTjTX8Md3o)
