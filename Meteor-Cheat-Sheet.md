@@ -32,7 +32,8 @@ New Videos with packages:
 
 [Notes from Video](https://github.com/wesleyfsmith/LaunchCode/wiki/Notes)
 
-Boilerplate Videos
+#Boilerplate Videos
+
 1. (This video was removed)
 2. (https://www.youtube.com/watch?v=CxKr2aInTqY)
 3. (https://www.youtube.com/watch?v=laU3hivBJZQ)
