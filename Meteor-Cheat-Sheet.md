@@ -44,3 +44,6 @@ New Videos with packages:
 8. [Adding image upload](https://www.youtube.com/watch?v=v5GPxBe7nGA)
 
 https://github.com/Lepozepo/S3/#create-your-amazon-s3
+
+9. [Publish and subcribe](https://www.youtube.com/watch?v=YiI5LNOhaok)
+10. [Security](https://www.youtube.com/watch?v=__dV4o52Gvo)
