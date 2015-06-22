@@ -27,3 +27,5 @@ Things that will get your problem rejected:
 - Your explanation is too confusing, or the steps aren't clear
 
 Effectively, it's your responsibility to make it as easy for us to help you. After we have solved your issue, we will send you a .zip of your project, as well as a description of what we changed.
+
+Also, easier problems will be solved first! So you should try to isolate and reduce the scope of your problem as much as possible.
