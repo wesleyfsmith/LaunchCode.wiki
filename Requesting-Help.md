@@ -8,7 +8,7 @@ This is the new format for getting debugging help. This is specifically for exis
     - Walk step by step through what you would like to happen.
     - Explain your biggest areas of confusion, as well as how you have currently been trying to solve the problem.
 
-- After you record the problem you are having, make a post to the code_help chatroom on slack. The post should include the following:
+- After you record the problem you are having, make a post to the debug_help chatroom on slack. The post should include the following:
     - A .zip of your project folder
     - A text description of what you are trying to accomplish
     - The names of all the files related the the issue
